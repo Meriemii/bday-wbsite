@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Mohammed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+  <div class="aurora" aria-hidden="true">
+    <div class="aurora-blob a1"></div>
+    <div class="aurora-blob a2"></div>
+    <div class="aurora-blob a3"></div>
+  </div>
+
+  
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  
+  <section id="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        June 28
+        <span class="eyebrow-line"></span>
+      </p>
+
+      <h1 class="hero-h1">
+        <span class="word w1">Happy</span>
+        <span class="word w2"><em>Birthday</em></span>
+      </h1>
+
+      <div class="name-row" id="friend-name" aria-label="Mohammed">
+        <span>M</span><span>O</span><span>H</span><span>A</span><span>M</span><span>M</span><span>E</span><span>D</span>
+      </div>
+
+      <p class="hero-sub">for the one who deserves every beautiful thing life has to offer</p>
+
+      <p class="tiny-note">made with a little too much care and css.</p>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span class="scroll-text">scroll</span>
+      <div class="scroll-track"><div class="scroll-dot"></div></div>
+    </div>
+  </section>
+
+  
+  <section id="story">
+    <div class="story-inner">
+      <p id="typewriter" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  
+  <section id="letter-section">
+    <div class="letter-wrapper">
+
+      
+      <div id="envelope-wrap" role="button" tabindex="0" aria-label="Open letter">
+        <div id="envelope">
+          <div class="env-shadow"></div>
+          <div class="env-back"></div>
+          <div class="env-left-flap"></div>
+          <div class="env-right-flap"></div>
+          <div class="env-bottom-flap"></div>
+          <div class="env-top-flap"></div>
+          <div class="env-front">
+            <span class="env-seal">✦</span>
+          </div>
+        </div>
+        <p class="env-hint">tap to open</p>
+      </div>
+
+
+      <div id="loading" class="hidden" aria-live="polite">
+        <p id="l1" class="line">...</p>
+        <p id="l2" class="line">Oops.</p>
+        <p id="l3" class="line">I got a little excited.</p>
+        <p id="l4" class="line">Give me a second...</p>
+        <p id="l5" class="line">Looking for your letter...</p>
+        <p id="l6" class="line">Found it! ✦</p>
+      </div>
+
+      
+      <article id="letter" class="hidden">
+        <header class="letter-top">
+          <span class="letter-date">June 28</span>
+          <span class="letter-dash"></span>
+          <span class="letter-to">Mohammed</span>
+        </header>
+
+        <h2>Happy Birthday.</h2>
+
+        <p>
+          So... this definitely took longer than I expected.
+          <br><br>
+          I could've just sent you a message like everyone else.
+          But where's the fun in that?
+          <br><br>
+          I wanted to make you something that would make you smile,
+          even if it's just for a few minutes.
+          <br><br>
+          I hope this year is a little kinder to you.
+          I hope you laugh more, worry less,
+          and find yourself surrounded by people who genuinely care about you.
+          <br><br>
+          Thank you for being you.
+          <br><br>
+          Happy Birthday.
+          <br><br>
+          — Meriemii
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  
+  <section id="wishes">
+    <div class="wish-track">
+      <div class="wish-card" data-dir="left">
+        <div class="wish-index">01</div>
+        <p>I hope this year is kinder to you.</p>
+      </div>
+      <div class="wish-card" data-dir="right">
+        <div class="wish-index">02</div>
+        <p>I hope you never lose your sense of humor.</p>
+      </div>
+      <div class="wish-card" data-dir="left">
+        <div class="wish-index">03</div>
+        <p>I hope life surprises you in good ways.</p>
+      </div>
+      <div class="wish-card" data-dir="right">
+        <div class="wish-index">04</div>
+        <p>And I hope today makes you smile.</p>
+      </div>
+    </div>
+
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee">
+        <span>Happy Birthday&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+        <span>Happy Birthday&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+        <span>Happy Birthday&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+        <span>Happy Birthday&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+        <span>Happy Birthday&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+        <span>Happy Birthday&nbsp;&nbsp;✦&nbsp;&nbsp;</span>
+      </div>
+    </div>
+
+    <h1 id="big-birthday">Happy<br><em>Birthday.</em></h1>
+
+    <p id="emo-text" aria-live="polite"></p>
+  </section>
+
+  
+  <section id="final-joke">
+    <button id="dontPress">DO NOT PRESS</button>
+
+    <div id="countdown" class="hidden">
+      <p id="countText"></p>
+    </div>
+
+    <div id="final-message" class="hidden">
+      <div class="final-ornament">✦</div>
+      <h1>Thanks for existing.</h1>
+      <p>
+        The world is a little brighter<br>
+        because you're in it.<br><br>
+        Happy Birthday.<br><br>
+        — Mary&nbsp;🌊
+      </p>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
